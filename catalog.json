@@ -2029,6 +2029,21 @@
           "sha256": "71521addcef001d9ee78859baf6932bd1a8d33a846bbf11e96bf9c97a4d4f632"
         }
       ]
+    },
+    {
+      "slug": "manage-pr-queue",
+      "name": "Manage a pull-request queue",
+      "description": "Maintain a repository’s pull-request queue. Take over eligible work, repair failures and conflicts, combine related changes and verify the resulting merge.",
+      "category": "Engineering",
+      "origin": "nessie",
+      "source": null,
+      "documents": [
+        {
+          "path": "SKILL.md",
+          "file": "skills/manage-pr-queue/SKILL.md",
+          "sha256": "73599be1cf849c3b7c345141c6af8a12579e5846d00100786c3f3782a307bded"
+        }
+      ]
     }
   ],
   "apps": []

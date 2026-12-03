@@ -41,9 +41,9 @@ async function fixture(run) {
   }
 }
 
-test('all 56 current candidates and legal notices validate', async () => {
+test('all 57 current candidates and legal notices validate', async () => {
   const result = await validateCatalog(repository);
-  assert.equal(result.skills, 56);
+  assert.equal(result.skills, 57);
   assert.equal(result.apps, 0);
   assert.ok(result.largest.combined < 18000);
 });

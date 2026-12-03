@@ -1,8 +1,9 @@
 # Attribution and modification notices
 
-The workflows in this distribution are modified adaptations. Each file is mapped
-to its exact source commit, source paths, authors, SHA-256 hashes and changes in
-[catalog.json](catalog.json). All entries are community-origin candidates.
+The catalogue records source commits, authors, file hashes and changes for its
+56 community adaptations. Manage a pull-request queue is an original
+UnlikeOtherAI workflow released under the root MIT license. See the
+[catalogue](catalog.json) and [license index](license-index.json).
 Nessie approval and model security checks are separate product decisions; neither
 is asserted by this repository.
 

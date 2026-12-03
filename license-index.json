@@ -680,6 +680,18 @@
         "licenses/matt-LICENSE.txt",
         "NOTICE.md"
       ]
+    },
+    {
+      "slug": "manage-pr-queue",
+      "license": "MIT",
+      "authors": [
+        "UnlikeOtherAI"
+      ],
+      "adaptedBy": "UnlikeOtherAI",
+      "notices": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
     }
   ]
 }
