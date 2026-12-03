@@ -1,11 +1,11 @@
 # Nessie skills
 
 Reusable workflows for agents, with exact source attribution and readable,
-self-contained instructions. The initial catalogue contains **56 skill
+self-contained instructions. The catalogue contains **57 skill
 candidates** in eight categories. They help with everyday work, marketing and
 engineering using supplied material and tools already authorized for the task.
 
-These are community-origin adaptations. Repository inclusion does not mean
+The catalogue includes 56 community adaptations and one original UnlikeOtherAI workflow. Repository inclusion does not mean
 Nessie approval, a successful prompt-injection check, or product publication.
 Nessie imports drafts from an exact commit and checks the complete version
 before an eligible release can be published. It never follows the branch head
@@ -22,7 +22,7 @@ or updates agent instructions automatically.
 | Email marketing | 3 |
 | Campaigns, advertising and partnerships | 5 |
 | Reporting and launches | 5 |
-| Engineering | 10 |
+| Engineering | 11, including [Manage a pull-request queue](skills/manage-pr-queue/SKILL.md) |
 
 Browse the [skills directory](skills) for entry files. The
 [catalogue manifest](catalog.json) maps every human name and purpose to its
@@ -71,7 +71,7 @@ service. See [SECURITY.md](SECURITY.md) for the limits and safe CI protocol, and
 [CONTRIBUTING.md](CONTRIBUTING.md) to propose a workflow.
 
 The [synthetic evaluation cases](evals/README.md) define useful behavioral checks
-for all 56 candidates, including missing access and misleading source material.
+for all 57 candidates, including missing access and misleading source material.
 They have not been run against a model and contain no fabricated results.
 
 The [apps directory](apps/README.md) reserves future content-only MCP app
