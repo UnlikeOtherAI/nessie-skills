@@ -1,7 +1,7 @@
 # Nessie skills
 
 Reusable workflows for agents, with exact source attribution and readable,
-self-contained instructions. The catalogue contains **57 skill
+self-contained instructions. The catalogue contains **58 skill
 candidates** in eight categories. They help with everyday work, marketing and
 engineering using supplied material and tools already authorized for the task.
 
@@ -22,7 +22,7 @@ or updates agent instructions automatically.
 | Email marketing | 3 |
 | Campaigns, advertising and partnerships | 5 |
 | Reporting and launches | 5 |
-| Engineering | 11, including [Manage a pull-request queue](skills/manage-pr-queue/SKILL.md) |
+| Engineering | 12, including [Manage a pull-request queue](skills/manage-pr-queue/SKILL.md) and [Place development work on machines](skills/place-development-work/SKILL.md) |
 
 Browse the [skills directory](skills) for entry files. The
 [catalogue manifest](catalog.json) maps every human name and purpose to its
@@ -71,7 +71,7 @@ service. See [SECURITY.md](SECURITY.md) for the limits and safe CI protocol, and
 [CONTRIBUTING.md](CONTRIBUTING.md) to propose a workflow.
 
 The [synthetic evaluation cases](evals/README.md) define useful behavioral checks
-for all 57 candidates, including missing access and misleading source material.
+for all 58 candidates, including missing access and misleading source material.
 They have not been run against a model and contain no fabricated results.
 
 The [apps directory](apps/README.md) reserves future content-only MCP app
