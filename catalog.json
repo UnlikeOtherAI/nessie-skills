@@ -2044,6 +2044,21 @@
           "sha256": "73599be1cf849c3b7c345141c6af8a12579e5846d00100786c3f3782a307bded"
         }
       ]
+    },
+    {
+      "slug": "place-development-work",
+      "name": "Place development work on machines",
+      "description": "Decide which machine works a ticket, how many coding sessions run at once and which model does which work, from the machines' own readings and limits.",
+      "category": "Engineering",
+      "origin": "nessie",
+      "source": null,
+      "documents": [
+        {
+          "path": "SKILL.md",
+          "file": "skills/place-development-work/SKILL.md",
+          "sha256": "88275a236a0beef4da6724c5919d9c77b05c52d278140b9e561efa162096295a"
+        }
+      ]
     }
   ],
   "apps": []

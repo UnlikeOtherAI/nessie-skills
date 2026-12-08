@@ -692,6 +692,18 @@
         "LICENSE",
         "NOTICE.md"
       ]
+    },
+    {
+      "slug": "place-development-work",
+      "license": "MIT",
+      "authors": [
+        "UnlikeOtherAI"
+      ],
+      "adaptedBy": "UnlikeOtherAI",
+      "notices": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
     }
   ]
 }
